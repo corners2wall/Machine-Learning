@@ -1,2 +1,3 @@
 # Machine-Learning
-My journey in ml
+
+My journey in machine learning, python and mathematic
